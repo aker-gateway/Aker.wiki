@@ -12,5 +12,10 @@ Today's security challenges requires a different approach to monitor whats going
 
 <a name="problem" />
 ## What Problem Does Aker Solve?
-There are many existing approaches to record SSH sessions, all adapt to the traditional SSH access shown below 
- 
+There are many published open-source approaches to record SSH sessions, the common thing is they all tried to adapt to the traditional SSH access pattern
+
+[[images/traditional_ssh.png]]
+
+This pattern lead to solutions that tries to log user activity on the endpoints (Linux servers), and push the logs to a centralized logging server, there is a simple problem in this approach.
+
+* In many cases your users may have root access on the 
