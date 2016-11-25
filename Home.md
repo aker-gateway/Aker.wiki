@@ -44,3 +44,4 @@ With ongoing development of Aker we will try to make it as friction-less as it c
 
 Aker has a simple flowchart - so far - the authentication and authorization part is relayed **securely** to the Identity provider. Right now the work is ongoing to integrate with [FreeIPA](https://github.com/freeipa/freeipa) .
 
+[[images/Aker_flow.png]]
