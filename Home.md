@@ -26,4 +26,8 @@ Aker tries to address the SSH recording needs and challenges in a different way.
 
 [[images/centeralized_ssh.png]] 
 
-You get the idea, right ?  users on 
+You get the idea, right ? 
+
+Users on Aker SSH gateway have no super **root** powers nor they have a shell, instead they get an intuitive text based window, listing the servers they are allowed to access .
+
+[[images/gateway.png]]
