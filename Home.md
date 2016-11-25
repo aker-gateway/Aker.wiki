@@ -11,15 +11,19 @@ Today's security challenges requires a different approach to monitor whats going
 
 <a name="problem" />
 ## What Problem Does Aker Solve?
-There are many published open-source approaches to record SSH sessions, the common thing is they all tried to adapt to the traditional SSH access pattern
+There are many published open-source approaches to record SSH sessions, but the problem is they all tried to adapt to the traditional SSH access pattern
 
 [[images/traditional_ssh.png]]
 
-This pattern lead to solutions that tries to log user activity on the endpoints (Linux servers), and push the logs to a centralized logging server, but IMHO there is a simple problem in this approach, in most cases some of the users have **root** access on the Linux servers, hence they may have the ability to : 
+This pattern lead to "SSH recording" solutions that tries to log user activity on the endpoints (Linux servers), and push the logs to a centralized logging server, but IMHO there is a problem in this approach, in most cases a subset of the users have **root** access on the Linux servers, hence they may have the ability to : 
 
-* Manipulate the logged details .
+* Manipulate the logging .
 * Route logged traffic to different server .
 * Stop logging all together .
 
 
-Aker tries to address the SSH recording needs and challenges in a different way
+Aker tries to address the SSH recording needs and challenges in a different way. By adding SSH gateways to guard your environment as a central location to capture, maintain and audit your SSH sessions .
+
+[[images/centeralized_ssh.png]] 
+
+You get the idea, right ?  users on 
