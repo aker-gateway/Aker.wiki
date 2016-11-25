@@ -2,7 +2,7 @@
 
 1. <a href="#what">What Is Aker?</a>
 2. <a href="#problem">What Problem Does Aker Solve?</a>
-3. <a href="#flowchart">What's Flowchart Of Aker?</a>
+3. <a href="#flowchart">What Is The Flowchart Of Aker?</a>
 
 
 <a name="what" />
@@ -40,7 +40,7 @@ With ongoing development of Aker we will try to make it as friction-less as it c
 
 
 <a name="flowchart" />
-## What's Flowchart Of Aker?
+## What Is The Flowchart Of Aker?
 
 Aker has a simple flowchart - so far - the authentication and authorization part is relayed **securely** to the Identity provider. Right now the work is ongoing to integrate with [FreeIPA](https://github.com/freeipa/freeipa) .
 
