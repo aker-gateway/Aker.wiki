@@ -42,6 +42,6 @@ With ongoing development of Aker we will try to make it as friction-less as it c
 <a name="flowchart" />
 ## What Is The Flowchart Of Aker?
 
-Aker has a simple flowchart - so far - the authentication and authorization part is relayed **securely** to the Identity provider. Right now the work is ongoing to integrate with [FreeIPA](https://github.com/freeipa/freeipa) .
+Aker - so far - has a simple flowchart, the authentication and authorization part is relayed **securely** to the Identity provider. Right now the work is ongoing to integrate with another awesome open-source project, [FreeIPA](https://github.com/freeipa/freeipa) .
 
 [[images/Aker_flow.png]]
