@@ -2,8 +2,7 @@
 
 1. <a href="#what">What Is Aker?</a>
 2. <a href="#problem">What Problem Does Aker Solve?</a>
-3. <a href="#principles">What Design Principles Underlie Aker?</a>
-4. <a href="#how">How Does Aker Accomplish Its Goals?</a>
+
 
 <a name="what" />
 ## What Is Aker?
@@ -12,5 +11,15 @@ Today's security challenges requires a different approach to monitor whats going
 
 <a name="problem" />
 ## What Problem Does Aker Solve?
-There are many existing approaches to record SSH sessions, all adapt to the traditional SSH access shown below 
- 
+There are many published open-source approaches to record SSH sessions, the common thing is they all tried to adapt to the traditional SSH access pattern
+
+[[images/traditional_ssh.png]]
+
+This pattern lead to solutions that tries to log user activity on the endpoints (Linux servers), and push the logs to a centralized logging server, but IMHO there is a simple problem in this approach, in most cases some of the users have **root** access on the Linux servers, hence they may have the ability to : 
+
+* Manipulate the logged details .
+* Route logged traffic to different server .
+* Stop logging all together .
+
+
+Aker tries to address the SSH recording needs and challenges in a different way
