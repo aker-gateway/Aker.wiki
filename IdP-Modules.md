@@ -42,7 +42,7 @@
 			self.config = config
 			self._allowed_ssh_hosts  = []
 			self.username = username
-			self.hosts_file = self.config.get("General","hosts_file","hosts.yaml)
+			self.hosts_file = self.config.get("General","hosts_file","hosts.yaml")
 			self.datamap = yaml.load(open(self.hosts_file,'r'))
 			self.usergroups = []
 			self.find_hosts()
