@@ -9,7 +9,7 @@
 
 
 ### The role of an IdP Module
-* The role of IdP modules is to return a list -python data structure- of hosts/servers the user is allowed access to. An IdP module handles communication with your infrastructure be it `MySQL DB`, `LDAP` or `AWS IAM` for example.
+* The role of IdP modules is to return a list -python data structure- of hosts/servers the user is allowed access to. An IdP module handles communication with your infrastructure be it `MySQL DB`, `LDAP` or `AWS IAM` or anything else.
 
 
 ### Setting up Identity Provider (IdP) in Aker, json example 
