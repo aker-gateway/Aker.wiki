@@ -6,11 +6,14 @@
 
 
 <a name="what" />
+
 ## What Is Aker?
+
 Today's security challenges requires a different approach to monitor whats going in your environment, whether your business require HIPPA or PCI-DSS Compliance or not, you still need to be aware of whats going in within your environment, Aker acts as a SSH gateway (a choke point) that records all users sessions, helping you to know details on **who** did **what** on your servers.
 
 
 <a name="problem" />
+
 ## What Problem Does Aker Solve?
 There are many published open-source approaches to record SSH sessions, but the problem is they all tried to adapt to the traditional SSH access pattern
 
@@ -40,6 +43,7 @@ With ongoing development of Aker we will try to make it as friction-less as it c
 
 
 <a name="flowchart" />
+
 ## What Is The Flowchart Of Aker?
 
 Aker - so far - has a simple flowchart, the authentication and authorization part is relayed **securely** to the Identity provider. Right now the work is ongoing to integrate with another awesome open-source project, [FreeIPA](https://github.com/freeipa/freeipa) .
